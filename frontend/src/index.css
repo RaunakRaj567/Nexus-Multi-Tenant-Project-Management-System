@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #D6EAAD;
+  --bg-surface: #E3F1C5;
+  --bg-lane: #C5E092;
+  --border-soft: #AED270;
+  --accent: #84E119;
+  --accent-deep: #65B808;
+}
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 500;
+    background-color: var(--bg-canvas);
+    color: #111315;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-weight: 800;
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: #111315;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
